@@ -1,0 +1,24 @@
+.header {  
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 20px 15px;
+}
+
+.headerTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.headerDadosEx {
+  background: var(--amber-bg);
+  color: var(--amber);
+  padding: 6px 10px;
+  border-radius: 14px;
+  font-size: 13px;
+}

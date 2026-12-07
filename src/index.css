@@ -1,0 +1,28 @@
+:root {
+  --bg: #0d1813;
+  --surface: #16241d;
+  --surface2: #1d3026;
+  --ink: #edf5ef;
+  --muted: #a7bcb0;
+  --line: #2a4235;
+  --green: #4ade80;
+  --green2: #86efac;
+  --amber: #fbbf24;
+  --amber-bg: #3a2e0a;
+  --red: #fca5a5;
+  --red-bg: #3b1512;
+  --blue-bg: #172a3d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans",system-ui,sans-serif;
+}
+
+body, #root {
+  background: var(--bg);
+  width: 100%;
+}
+

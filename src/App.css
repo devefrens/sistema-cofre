@@ -1,0 +1,5 @@
+.wrap {
+  background: var(--surface);
+  padding: 15px;
+  border: 1px solid var(--line);
+}

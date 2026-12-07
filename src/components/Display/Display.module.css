@@ -1,0 +1,49 @@
+.totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 16px;
+  gap: 10px;
+}
+
+.totals div {
+  color: var(--muted);
+  padding: 16px;
+  border-radius: 14px; 
+}
+
+.entradas {
+  border: 1px solid var(--line);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.entradas small {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.valorEntrada {
+  color: var(--green2);
+}
+
+.saidas {
+  border: 1px solid var(--line);
+}
+
+.valorSaida {
+  color: var(--red);
+}
+
+.saldos {
+  border: 1px solid var(--line);
+}
+
+.valorSaldo {
+  color: var(--ink);
+}
+
+/* */
+
